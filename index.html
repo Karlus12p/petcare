@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare | Clínica Veterinária</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+
+            <a href="#inicio" class="logo">
+                <img src="./assets/image.png" alt="Logo PetCare">
+                <h2 style="color: #0B1E4F;">Pet<span style="color: #16A085;">Care</span></h2>
+            </a>
+
+            <ul class="nav" id="nav">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#funcionalidades">Serviços</a></li>
+                <li><a href="#beneficios">Diferenciais</a></li>
+                <li><a href="#contato">Contato</a></li>
+
+                <li class="nav-actions">
+                    <a href="login.html" class="btn btn-entrar">Entrar</a>
+                    <a href="cadastro.html" class="btn btn-cadastrar">Cadastrar</a>
+                </li>
+            </ul>
+
+            <div class="actions">
+                <a href="login.html" class="btn btn-entrar">Entrar</a>
+                <a href="cadastro.html" class="btn btn-cadastrar">Cadastrar</a>
+            </div>
+
+            <button class="hamburguer" id="btn-menu">☰</button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- INÍCIO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-inner">
+
+                <div class="hero-texto">
+
+                    <span class="hero-etiqueta">
+                        Cuidando de quem você ama!
+                    </span>
+
+                    <h1 class="hero-titulo">
+                        Amor, cuidado e saúde para seu
+                        <span>pet!</span>
+                    </h1>
+
+                    <p class="hero-descricao">
+                        Na PetCare, seu melhor amigo recebe atendimento
+                        veterinário de qualidade, carinho e atenção em
+                        todas as fases da vida.
+                    </p>
+
+                    <div class="hero-botoes">
+
+                        <a href="cadastro.html" class="btn btn-primario btn-grande">
+                            Agendar consulta
+                        </a>
+
+                        <a href="#funcionalidades" class="btn btn-contorno btn-grande">
+                            <span class="material-symbols-outlined">pets</span>
+                            Conhecer serviços
+                        </a>
+
+                    </div>
+
+                    <ul class="hero-vantagens">
+
+                        <li>
+                            <span class="material-symbols-outlined">verified_user</span>
+                            <p><strong>Confiança</strong> Atendimento responsável</p>
+                        </li>
+
+                        <li>
+                            <span class="material-symbols-outlined">favorite</span>
+                            <p>Amor pelos animais</p>
+                        </li>
+
+                        <li>
+                            <span class="material-symbols-outlined">schedule</span>
+                            <p>Agendamento fácil</p>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <img
+                    src="./assets/dashboard.png"
+                    alt="Atendimento veterinário"
+                    class="hero-imagem"
+                >
+
+            </div>
+        </section>
+                <!-- SOBRE -->
+        <section class="secao" id="sobre">
+            <div class="container">
+
+                <h2 class="secao-titulo">Sobre a PetCare</h2>
+
+                <div class="sobre-conteudo">
+
+                    <div class="sobre-texto">
+                        <p>
+                            A <strong>PetCare</strong> é uma clínica veterinária
+                            dedicada à saúde, ao bem-estar e à qualidade de vida
+                            dos animais. Nosso objetivo é oferecer atendimento
+                            especializado e acolhedor para cada paciente.
+                        </p>
+
+                        <p>
+                            Sabemos que os animais são parte da família.
+                            Por isso, trabalhamos com dedicação, carinho e
+                            responsabilidade para proporcionar os melhores
+                            cuidados ao seu companheiro.
+                        </p>
+                    </div>
+
+                    <ul class="sobre-destaques">
+
+                        <li>
+                            <div class="beneficio-circulo">
+                                <span class="material-symbols-outlined">flag</span>
+                            </div>
+
+                            <div>
+                                <h3>Nosso objetivo</h3>
+                                <p>Promover saúde e qualidade de vida para os animais.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="beneficio-circulo">
+                                <span class="material-symbols-outlined">pets</span>
+                            </div>
+
+                            <div>
+                                <h3>Para quem</h3>
+                                <p>Cães, gatos e seus tutores que buscam cuidado e proteção.</p>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section class="secao" id="funcionalidades">
+            <div class="container">
+
+                <h2 class="secao-titulo">Nossos Serviços</h2>
+
+                <div class="cards">
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">medical_services</span>
+                        <h3>Consultas Veterinárias</h3>
+                        <p>Atendimento clínico para avaliar a saúde e acompanhar o desenvolvimento do seu animal.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">vaccines</span>
+                        <h3>Vacinação</h3>
+                        <p>Proteção e prevenção de doenças por meio de protocolos de vacinação adequados.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">biotech</span>
+                        <h3>Exames Laboratoriais</h3>
+                        <p>Exames para auxiliar no diagnóstico e no acompanhamento da saúde dos pets.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">content_cut</span>
+                        <h3>Banho e Tosa</h3>
+                        <p>Cuidados com higiene, beleza e conforto para manter seu animal sempre bem cuidado.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">healing</span>
+                        <h3>Cuidados Preventivos</h3>
+                        <p>Acompanhamento periódico e orientações para prevenir doenças e promover bem-estar.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+                <!-- COMO FUNCIONA -->
+        <section class="secao" id="como-funciona">
+            <div class="container">
+
+                <h2 class="secao-titulo">Como funciona o atendimento</h2>
+
+                <div class="passos">
+
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">1</span>
+                            <span class="material-symbols-outlined">calendar_month</span>
+                        </div>
+                        <h3>Agende sua consulta</h3>
+                        <p>Escolha o melhor dia e horário para trazer seu pet.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">2</span>
+                            <span class="material-symbols-outlined">pets</span>
+                        </div>
+                        <h3>Recepção do Pet</h3>
+                        <p>Seu animal recebe atenção e acolhimento desde a chegada.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">3</span>
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <h3>Avaliação Veterinária</h3>
+                        <p>O veterinário realiza uma avaliação clínica do animal.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">4</span>
+                            <span class="material-symbols-outlined">assignment</span>
+                        </div>
+                        <h3>Orientações</h3>
+                        <p>Você recebe as recomendações e os cuidados necessários.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">5</span>
+                            <span class="material-symbols-outlined">favorite</span>
+                        </div>
+                        <h3>Acompanhamento</h3>
+                        <p>Continuamos acompanhando a saúde e o bem-estar do seu pet.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFÍCIOS -->
+        <section class="secao" id="beneficios">
+            <div class="container">
+
+                <h2 class="secao-titulo">Por que escolher a PetCare?</h2>
+
+                <ul class="beneficios">
+
+                    <li>
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </div>
+                        <h3>Amor pelos Animais</h3>
+                        <p>Tratamos cada pet com carinho, respeito e dedicação.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <h3>Profissionais Qualificados</h3>
+                        <p>Equipe preparada para oferecer atendimento veterinário responsável.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">schedule</span>
+                        </div>
+                        <h3>Agendamento Fácil</h3>
+                        <p>Organize as consultas do seu animal de maneira prática.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">health_and_safety</span>
+                        </div>
+                        <h3>Saúde e Prevenção</h3>
+                        <p>Incentivamos cuidados preventivos para uma vida mais saudável.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">verified_user</span>
+                        </div>
+                        <h3>Confiança e Segurança</h3>
+                        <p>Atendimento com responsabilidade e atenção aos pacientes.</p>
+                    </li>
+
+                </ul>
+
+                <!-- CHAMADA FINAL -->
+                <div class="cta">
+
+                    <div class="cta-icone">
+                        <span class="material-symbols-outlined">pets</span>
+                    </div>
+
+                    <div class="cta-texto">
+                        <h2>Seu pet merece o melhor cuidado!</h2>
+                        <p>Agende uma consulta e cuide de quem faz parte da sua família.</p>
+                    </div>
+
+                    <a href="cadastro.html" class="btn btn-primario btn-grande">
+                        Agendar agora
+                    </a>
+
+                </div>
+            </div>
+        </section>
+                <!-- CONTATO -->
+        <section class="secao" id="contato">
+            <div class="container">
+
+                <h2 class="secao-titulo">Entre em Contato</h2>
+
+                <div class="contato-conteudo">
+
+                    <div class="contato-info">
+                        <h3>Fale com a PetCare</h3>
+
+                        <p>
+                            Tem alguma dúvida ou deseja agendar uma consulta?
+                            Entre em contato conosco. Será um prazer atender você
+                            e seu melhor amigo!
+                        </p>
+
+                        <ul class="contato-lista">
+
+                            <li>
+                                <span class="material-symbols-outlined">mail</span>
+                                petcare@gmail.com.br
+                            </li>
+
+                            <li>
+                                <span class="material-symbols-outlined">call</span>
+                                (63) 98430-4078
+                            </li>
+
+                            <li>
+                                <span class="material-symbols-outlined">schedule</span>
+                                Segunda a Sexta, das 9h às 17h
+                            </li>
+
+                            <li>
+                                <span class="material-symbols-outlined">location_on</span>
+                                Atendimento veterinário
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <form class="contato-form" id="form-contato">
+
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" rows="5" placeholder="Como podemos ajudar você e seu pet?" required></textarea>
+
+                        <button type="submit" class="btn btn-primario btn-grande">
+                            Enviar mensagem
+                        </button>
+
+                        <p class="form-aviso" id="form-aviso"></p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-colunas">
+
+            <div class="footer-sobre">
+                <a href="#inicio" class="footer-logo">
+                    <img src="./assets/image.png" alt="Logo PetCare">
+                    <span>PETCARE</span>
+                </a>
+
+                <p>
+                    Cuidando da saúde e do bem-estar dos animais
+                    com carinho, dedicação e responsabilidade.
+                </p>
+            </div>
+
+            <div>
+                <h3>Navegação</h3>
+                <ul class="footer-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#funcionalidades">Serviços</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#beneficios">Diferenciais</a></li>
+                    <li><a href="#sobre">Sobre nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Atendimento</h3>
+                <ul class="footer-links">
+                    <li><a href="#funcionalidades">Consultas</a></li>
+                    <li><a href="#funcionalidades">Vacinação</a></li>
+                    <li><a href="#funcionalidades">Exames</a></li>
+                    <li><a href="#funcionalidades">Banho e Tosa</a></li>
+                    <li><a href="#contato">Agendamentos</a></li>
+                </ul>
+            </div>
+
+            <address class="footer-contato">
+                <h3>Contato</h3>
+
+                <a href="mailto:contato@petcare.com.br">
+                    <span class="material-symbols-outlined">mail</span>
+                    petcare@gmail.com.br
+                </a>
+
+                <a href="tel:+5563999999999">
+                    <span class="material-symbols-outlined">call</span>
+                    (63) 98430-4078
+                </a>
+
+                <div class="footer-redes">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </address>
+
+        </div>
+
+        <div class="footer-copyright">
+            <p>© <span id="ano"></span> PetCare. Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
